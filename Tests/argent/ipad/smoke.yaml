@@ -1,0 +1,17 @@
+version: 1
+requires: { platform: ios }
+steps:
+  - launch: { ios: { app: com.uxheavy.sill, args: ['-SillLayout', '834x1194'] } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'square.grid.2x2' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Text size' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'keyboard' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'rectangle.and.hand.point.up.left' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'slider.horizontal.3' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'arrow.down.right.and.arrow.up.left' } }
+  - tool: screenshot

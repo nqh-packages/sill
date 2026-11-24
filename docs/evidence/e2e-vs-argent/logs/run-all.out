@@ -1,0 +1,22 @@
+tool=e2e rep=1 date=2026-11-24T02:14:41Z
+load1_at_start=12.38 waited_polls=10
+ipad_phase_s=143.3 phone_phase_s=66.2 total_s=209.6 rc_ipad=3 rc_phone=1
+tool=argent rep=1 date=2026-11-24T02:21:18Z
+load1_at_start=12.83 waited_polls=8
+ipad_boot_s=13.0 phone_boot_s=18.9
+ipad_phase_s=63.4 phone_phase_s=40.0 total_s=103.4 rc_ipad=1 rc_phone=0
+tool=e2e rep=2 date=2026-11-24T02:25:28Z
+load1_at_start=12.34 waited_polls=9
+ipad_phase_s=128.4 phone_phase_s=70.4 total_s=198.8 rc_ipad=3 rc_phone=1
+tool=argent rep=2 date=2026-11-24T02:31:33Z
+load1_at_start=12.89 waited_polls=6
+ipad_boot_s=8.6 phone_boot_s=17.4
+ipad_phase_s=50.7 phone_phase_s=38.6 total_s=89.3 rc_ipad=1 rc_phone=0
+tool=e2e rep=3 date=2026-11-24T02:34:50Z
+load1_at_start=11.24 waited_polls=7
+ipad_phase_s=62.3 phone_phase_s=68.7 total_s=130.9 rc_ipad=3 rc_phone=1
+tool=argent rep=3 date=2026-11-24T02:39:08Z
+load1_at_start=11.76 waited_polls=5
+ipad_boot_s=8.4 phone_boot_s=12.7
+ipad_phase_s=59.9 phone_phase_s=36.6 total_s=96.5 rc_ipad=1 rc_phone=0
+ALLDONE

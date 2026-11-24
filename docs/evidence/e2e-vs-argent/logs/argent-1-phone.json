@@ -1,0 +1,1506 @@
+{
+  "ok": true,
+  "total": 2,
+  "passed": 2,
+  "failed": 0,
+  "skipped": 0,
+  "durationMs": 20901,
+  "e2eTests": [
+    {
+      "path": "control-center.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "control-center",
+        "flow": "control-center",
+        "device": "3AD77192-5565-4298-957E-EB83B917094D",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "durationMs": 2022,
+            "flow": "control-center"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 2773
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Streaming"
+              },
+              "timeoutMs": 10000,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 2773,
+            "flow": "control-center"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "gesture-swipe",
+            "result": {
+              "swiped": true,
+              "timestampMs": 1795487106338
+            },
+            "args": {
+              "fromX": 0.5,
+              "fromY": 0.93,
+              "toX": 0.5,
+              "toY": 0.55,
+              "durationMs": 400,
+              "momentum": false,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 1725,
+            "flow": "control-center"
+          },
+          {
+            "index": 3,
+            "kind": "wait",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "durationMs": 801,
+            "flow": "control-center"
+          },
+          {
+            "index": 4,
+            "kind": "idle",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "durationMs": 471,
+            "flow": "control-center"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 154
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "role": "AXButton",
+                "text": "Quality, Auto"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 154,
+            "flow": "control-center"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "90edfead-a181-43b1-afc5-47b12373048b",
+                "kind": "screenshot",
+                "filename": "823261000-1795487108832.png",
+                "mimeType": "image/png",
+                "size": 73110,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/823261000-1795487108832.png",
+                "mtimeMs": 1795487108832.472
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 11,
+            "flow": "control-center"
+          }
+        ],
+        "startedAt": 1795487100625,
+        "durationMs": 8418
+      }
+    },
+    {
+      "path": "phone-workspace.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "phone-workspace",
+        "flow": "phone-workspace",
+        "device": "3AD77192-5565-4298-957E-EB83B917094D",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1930,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 928
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 929,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 26
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "keyboard"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 26,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 25
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "rectangle.and.hand.point.up.left"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 25,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 4,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 25
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "slider.horizontal.3"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 25,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 24
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 25,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "f4524fd3-fc93-42ec-8058-be493a241c0a",
+                "kind": "screenshot",
+                "filename": "204545000-1795487112213.png",
+                "mimeType": "image/png",
+                "size": 41426,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/204545000-1795487112213.png",
+                "mtimeMs": 1795487112214.3035
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 12,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 7,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Minimize controls",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 8,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487112215
+            },
+            "args": {
+              "x": 0.727,
+              "y": 0.9565,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 53,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 9,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 960,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 10,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 23,
+              "note": "condition met immediately — the selector never matched any element, so it may have already been hidden before the wait, or the selector is wrong"
+            },
+            "args": {
+              "condition": "hidden",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 23,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 11,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Controls (corner orb)",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 12,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487113251
+            },
+            "args": {
+              "x": 0.957,
+              "y": 0.962,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 13,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1161,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 14,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 30
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 31,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 15,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Trackpad",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 16,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487114495
+            },
+            "args": {
+              "x": 0.528,
+              "y": 0.9565,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 17,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1176,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 18,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 47
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Stow trackpad"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 47,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 19,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "105299db-0607-4229-90d7-4ed1f4c776ad",
+                "kind": "screenshot",
+                "filename": "771366000-1795487115781.png",
+                "mimeType": "image/png",
+                "size": 43303,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/771366000-1795487115781.png",
+                "mtimeMs": 1795487115782.2246
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 13,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 20,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Stow trackpad",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 21,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487115783
+            },
+            "args": {
+              "x": 0.9195,
+              "y": 0.6035,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 22,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1182,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 23,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 26
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 26,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 24,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Controls",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 25,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487117044
+            },
+            "args": {
+              "x": 0.628,
+              "y": 0.9565,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 51,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 26,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1636,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 27,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 109
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Full Screen"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 110,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 28,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "0c7c52c0-fd81-4dc6-8936-300a849c04b3",
+                "kind": "screenshot",
+                "filename": "842520000-1795487118904.png",
+                "mimeType": "image/png",
+                "size": 47504,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/842520000-1795487118904.png",
+                "mtimeMs": 1795487118904.4258
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 64,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 29,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Menus (first match: the button)",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 30,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487118905
+            },
+            "args": {
+              "x": 0.722,
+              "y": 0.743,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 31,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 922,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 32,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 151
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "File"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 151,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 33,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "7a71662c-b540-4fcf-a8bf-9ab70a0c6d0f",
+                "kind": "screenshot",
+                "filename": "30738000-1795487120092.png",
+                "mimeType": "image/png",
+                "size": 45590,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/30738000-1795487120092.png",
+                "mtimeMs": 1795487120092.2642
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 62,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 34,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Done",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 35,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487120093
+            },
+            "args": {
+              "x": 0.8535,
+              "y": 0.517,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 54,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 36,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1147,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 37,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 30
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 31,
+            "flow": "phone-workspace"
+          }
+        ],
+        "startedAt": 1795487109055,
+        "durationMs": 12433
+      }
+    }
+  ],
+  "flows": [
+    {
+      "path": "control-center.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "control-center",
+        "flow": "control-center",
+        "device": "3AD77192-5565-4298-957E-EB83B917094D",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "durationMs": 2022,
+            "flow": "control-center"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 2773
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Streaming"
+              },
+              "timeoutMs": 10000,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 2773,
+            "flow": "control-center"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "gesture-swipe",
+            "result": {
+              "swiped": true,
+              "timestampMs": 1795487106338
+            },
+            "args": {
+              "fromX": 0.5,
+              "fromY": 0.93,
+              "toX": 0.5,
+              "toY": 0.55,
+              "durationMs": 400,
+              "momentum": false,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 1725,
+            "flow": "control-center"
+          },
+          {
+            "index": 3,
+            "kind": "wait",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "durationMs": 801,
+            "flow": "control-center"
+          },
+          {
+            "index": 4,
+            "kind": "idle",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "durationMs": 471,
+            "flow": "control-center"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 154
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "role": "AXButton",
+                "text": "Quality, Auto"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 154,
+            "flow": "control-center"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "e2eTest": "control-center",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "90edfead-a181-43b1-afc5-47b12373048b",
+                "kind": "screenshot",
+                "filename": "823261000-1795487108832.png",
+                "mimeType": "image/png",
+                "size": 73110,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/823261000-1795487108832.png",
+                "mtimeMs": 1795487108832.472
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 11,
+            "flow": "control-center"
+          }
+        ],
+        "startedAt": 1795487100625,
+        "durationMs": 8418
+      }
+    },
+    {
+      "path": "phone-workspace.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "phone-workspace",
+        "flow": "phone-workspace",
+        "device": "3AD77192-5565-4298-957E-EB83B917094D",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1930,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 928
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 929,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 26
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "keyboard"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 26,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 25
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "rectangle.and.hand.point.up.left"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 25,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 4,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 25
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "slider.horizontal.3"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 25,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 24
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 25,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "f4524fd3-fc93-42ec-8058-be493a241c0a",
+                "kind": "screenshot",
+                "filename": "204545000-1795487112213.png",
+                "mimeType": "image/png",
+                "size": 41426,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/204545000-1795487112213.png",
+                "mtimeMs": 1795487112214.3035
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 12,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 7,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Minimize controls",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 8,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487112215
+            },
+            "args": {
+              "x": 0.727,
+              "y": 0.9565,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 53,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 9,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 960,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 10,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 23,
+              "note": "condition met immediately — the selector never matched any element, so it may have already been hidden before the wait, or the selector is wrong"
+            },
+            "args": {
+              "condition": "hidden",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 23,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 11,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Controls (corner orb)",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 12,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487113251
+            },
+            "args": {
+              "x": 0.957,
+              "y": 0.962,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 13,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1161,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 14,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 30
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 31,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 15,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Trackpad",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 16,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487114495
+            },
+            "args": {
+              "x": 0.528,
+              "y": 0.9565,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 17,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1176,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 18,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 47
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Stow trackpad"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 47,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 19,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "105299db-0607-4229-90d7-4ed1f4c776ad",
+                "kind": "screenshot",
+                "filename": "771366000-1795487115781.png",
+                "mimeType": "image/png",
+                "size": 43303,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/771366000-1795487115781.png",
+                "mtimeMs": 1795487115782.2246
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 13,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 20,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Stow trackpad",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 21,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487115783
+            },
+            "args": {
+              "x": 0.9195,
+              "y": 0.6035,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 22,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1182,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 23,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 26
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 26,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 24,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Controls",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 25,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487117044
+            },
+            "args": {
+              "x": 0.628,
+              "y": 0.9565,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 51,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 26,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1636,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 27,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 109
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Full Screen"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 110,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 28,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "0c7c52c0-fd81-4dc6-8936-300a849c04b3",
+                "kind": "screenshot",
+                "filename": "842520000-1795487118904.png",
+                "mimeType": "image/png",
+                "size": 47504,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/842520000-1795487118904.png",
+                "mtimeMs": 1795487118904.4258
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 64,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 29,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Menus (first match: the button)",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 30,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487118905
+            },
+            "args": {
+              "x": 0.722,
+              "y": 0.743,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 52,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 31,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 922,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 32,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 151
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "File"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 151,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 33,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "7a71662c-b540-4fcf-a8bf-9ab70a0c6d0f",
+                "kind": "screenshot",
+                "filename": "30738000-1795487120092.png",
+                "mimeType": "image/png",
+                "size": 45590,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-DrAWkx/media/30738000-1795487120092.png",
+                "mtimeMs": 1795487120092.2642
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 62,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 34,
+            "kind": "echo",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "message": "tap Done",
+            "durationMs": 0,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 35,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795487120093
+            },
+            "args": {
+              "x": 0.8535,
+              "y": 0.517,
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 54,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 36,
+            "kind": "idle",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "durationMs": 1147,
+            "flow": "phone-workspace"
+          },
+          {
+            "index": 37,
+            "kind": "tool",
+            "e2eTest": "phone-workspace",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 30
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Apps"
+              },
+              "udid": "3AD77192-5565-4298-957E-EB83B917094D"
+            },
+            "durationMs": 31,
+            "flow": "phone-workspace"
+          }
+        ],
+        "startedAt": 1795487109055,
+        "durationMs": 12433
+      }
+    }
+  ]
+}

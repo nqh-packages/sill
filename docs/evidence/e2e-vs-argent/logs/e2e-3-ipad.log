@@ -1,0 +1,67 @@
+
+ RUN  e2e v0.24.0 /Users/nqh/.t3/worktrees/sill/t3-377bd0dc-9bdf28a427b65bf6/Tests/e2e
+      run 01a20b69-c5d3-7e43-9d23-18296a09c5bd · targets: ipad
+
+ℹ booting arena-c1 iPad (1 of 1)
+ℹ arena-c1 iPad: com.uxheavy.sill did not open (open com.uxheavy.sill failed: Session "e2e-ipad-0" is already bound to apple device "arena-c2 iPad" (D8F0AADC-F39D-43DE-918F-FFAF7647328B), but this request selected --device=arena-c1 iPad. Hint: To use the selected device, open it with a different --session name. Only if session "e2e-ipad-0" is yours: rerun with --session e2e-ipad-0 without device selectors, or run agent-device close --session e2e-ipad-0.); the first attempt opens it
+ℹ arena-c1 iPad: boot 6.7s, iOS runner 21.3s, open com.uxheavy.sill 3.0s
+ ✓ mobile engine for target "ipad" prepared 31.02s
+   × |ipad| tests/connect-screen.e2e.ts > the connect screen opens and closes Add a Mac 34ms
+     → boot failed: Session "e2e-ipad-0" is already bound to apple device "aren…
+ ❯ |ipad| tests/connect-screen.e2e.ts (1 test | 1 failed) 34ms
+   × |ipad| tests/pad-pencilkit-chrome.e2e.ts > the iPad dock: text size, a drag to the trailing edge, the corner orb, the trackpad 4.40s
+     → boot failed: Session "e2e-ipad-0" is already bound to apple device "aren…
+ ❯ |ipad| tests/pad-pencilkit-chrome.e2e.ts (1 test | 1 failed) 4.40s
+   × |ipad| tests/smoke.e2e.ts > the iPad chrome launches with its controls 11.09s
+     → snapshot failed: No active session "e2e-ipad-0". Run agent-device open <…
+ ❯ |ipad| tests/smoke.e2e.ts (1 test | 1 failed) 11.09s
+   × |ipad| tests/switcher-and-controls.e2e.ts > the switcher picks the Desktop, then Control Center opens 11.13s
+     → snapshot failed: No active session "e2e-ipad-0". Run agent-device open <…
+ ❯ |ipad| tests/switcher-and-controls.e2e.ts (1 test | 1 failed) 11.13s
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |ipad| tests/connect-screen.e2e.ts > the connect screen opens and closes Add a Mac
+ENGINE_FAILURE: boot failed: Session "e2e-ipad-0" is already bound to apple device "arena-c2 iPad" (D8F0AADC-F39D-43DE-918F-FFAF7647328B), but this request selected --device=arena-c1 iPad. Hint: To use the selected device, open it with a different --session name. Only if session "e2e-ipad-0" is yours: rerun with --session e2e-ipad-0 without device selectors, or run agent-device close --session e2e-ipad-0.
+ ❯ trace .e2e/results/connect-screen-the-connect-screen-opens-and-0e975002147a5f58/trace.md
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  |ipad| tests/pad-pencilkit-chrome.e2e.ts > the iPad dock: text size, a drag to the trailing edge, the corner orb, the trackpad
+ENGINE_FAILURE: boot failed: Session "e2e-ipad-0" is already bound to apple device "arena-c2 iPad" (D8F0AADC-F39D-43DE-918F-FFAF7647328B), but this request selected --device=arena-c1 iPad. Hint: To use the selected device, open it with a different --session name. Only if session "e2e-ipad-0" is yours: rerun with --session e2e-ipad-0 without device selectors, or run agent-device close --session e2e-ipad-0.
+ ❯ trace .e2e/results/pad-pencilkit-chrome-the-ipad-dock-text-size-a-drag-96682699abc9dd45/trace.md
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  |ipad| tests/smoke.e2e.ts > the iPad chrome launches with its controls
+APP_NOT_OPEN: snapshot failed: No active session "e2e-ipad-0". Run agent-device open <app> --session e2e-ipad-0 first, or omit --session to run against a device selector. Hint: Run agent-device session list to see the sessions this daemon holds. A daemon that was replaced or restarted starts without its predecessor's sessions.
+ ❯ trace .e2e/results/smoke-the-ipad-chrome-launches-with-3f462a96fafe21d5/trace.md
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  |ipad| tests/switcher-and-controls.e2e.ts > the switcher picks the Desktop, then Control Center opens
+APP_NOT_OPEN: snapshot failed: No active session "e2e-ipad-0". Run agent-device open <app> --session e2e-ipad-0 first, or omit --session to run against a device selector. Hint: Run agent-device session list to see the sessions this daemon holds. A daemon that was replaced or restarted starts without its predecessor's sessions.
+ ❯ trace .e2e/results/switcher-and-controls-the-switcher-picks-the-desktop-82aeb7a69da331d9/trace.md
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  4 failed | 0 passed (4)
+      Tests  4 failed | 0 passed (4)
+   Start at  03:37:22
+   Duration  30.26s
+     Traces  .e2e/results/ (4 pages, trace.md in each test's directory)
+
+     Failed  × |ipad| tests/connect-screen.e2e.ts:5 > the connect screen opens and closes Add a Mac
+               ENGINE_FAILURE: boot failed: Session "e2e-ipad-0" is already bound to apple device "arena-c2 iPad" (D8F0AADC-F39D-43DE-918F-FFAF7647328B), but this request selected --device=arena-c1 iPad. Hint: To use the selected device, open it with a different --session name. Only if session "e2e-ipad-0" is yours: rerun with --session e2e-ipad-0 without device selectors, or run agent-device close --session e2e-ipad-0.
+               trace .e2e/results/connect-screen-the-connect-screen-opens-and-0e975002147a5f58/trace.md
+             × |ipad| tests/pad-pencilkit-chrome.e2e.ts:5 > the iPad dock: text size, a drag to the trailing edge, the corner orb, the trackpad
+               ENGINE_FAILURE: boot failed: Session "e2e-ipad-0" is already bound to apple device "arena-c2 iPad" (D8F0AADC-F39D-43DE-918F-FFAF7647328B), but this request selected --device=arena-c1 iPad. Hint: To use the selected device, open it with a different --session name. Only if session "e2e-ipad-0" is yours: rerun with --session e2e-ipad-0 without device selectors, or run agent-device close --session e2e-ipad-0.
+               trace .e2e/results/pad-pencilkit-chrome-the-ipad-dock-text-size-a-drag-96682699abc9dd45/trace.md
+             × |ipad| tests/smoke.e2e.ts:5 > the iPad chrome launches with its controls
+               APP_NOT_OPEN: snapshot failed: No active session "e2e-ipad-0". Run agent-device open <app> --session e2e-ipad-0 first, or omit --session to run against a device selector. Hint: Run agent-device session list to see the sessions this daemon holds. A daemon that was replaced or restarted starts without its predecessor's sessions.
+               trace .e2e/results/smoke-the-ipad-chrome-launches-with-3f462a96fafe21d5/trace.md
+             × |ipad| tests/switcher-and-controls.e2e.ts:5 > the switcher picks the Desktop, then Control Center opens
+               APP_NOT_OPEN: snapshot failed: No active session "e2e-ipad-0". Run agent-device open <app> --session e2e-ipad-0 first, or omit --session to run against a device selector. Hint: Run agent-device session list to see the sessions this daemon holds. A daemon that was replaced or restarted starts without its predecessor's sessions.
+               trace .e2e/results/switcher-and-controls-the-switcher-picks-the-desktop-82aeb7a69da331d9/trace.md
+

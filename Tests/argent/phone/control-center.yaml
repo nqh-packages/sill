@@ -1,0 +1,13 @@
+version: 1
+requires: { platform: ios }
+steps:
+  - launch: { ios: { app: com.uxheavy.sill, args: ['-SillLayout', '402x874', '-SillIdiom', 'phone', '-SillSettings', '1', '-SillSettingsCase', 'auto'] } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Streaming' }, timeoutMs: 10000 }
+  - tool: gesture-swipe
+    args: { fromX: 0.5, fromY: 0.93, toX: 0.5, toY: 0.55, durationMs: 400, momentum: false }
+  - wait: 800
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { role: AXButton, text: 'Quality, Auto' } }
+  - tool: screenshot

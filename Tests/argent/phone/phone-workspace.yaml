@@ -1,0 +1,60 @@
+version: 1
+requires: { platform: ios }
+steps:
+  - launch: { ios: { app: com.uxheavy.sill, args: ['-SillLayout', '402x874', '-SillIdiom', 'phone'] } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Apps' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'keyboard' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'rectangle.and.hand.point.up.left' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'slider.horizontal.3' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'arrow.down.right.and.arrow.up.left' } }
+  - tool: screenshot
+  - echo: 'tap Minimize controls'
+  - tool: gesture-tap
+    args: { x: 0.727, y: 0.9565 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: hidden, selector: { text: 'Apps' } }
+  - echo: 'tap Controls (corner orb)'
+  - tool: gesture-tap
+    args: { x: 0.957, y: 0.962 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Apps' } }
+  - echo: 'tap Trackpad'
+  - tool: gesture-tap
+    args: { x: 0.528, y: 0.9565 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Stow trackpad' } }
+  - tool: screenshot
+  - echo: 'tap Stow trackpad'
+  - tool: gesture-tap
+    args: { x: 0.9195, y: 0.6035 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'arrow.down.right.and.arrow.up.left' } }
+  - echo: 'tap Controls'
+  - tool: gesture-tap
+    args: { x: 0.628, y: 0.9565 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Full Screen' } }
+  - tool: screenshot
+  - echo: 'tap Menus (first match: the button)'
+  - tool: gesture-tap
+    args: { x: 0.722, y: 0.743 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'File' } }
+  - tool: screenshot
+  - echo: 'tap Done'
+  - tool: gesture-tap
+    args: { x: 0.8535, y: 0.517 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Apps' } }

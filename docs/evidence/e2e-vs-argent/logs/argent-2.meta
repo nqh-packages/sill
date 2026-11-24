@@ -1,0 +1,4 @@
+tool=argent rep=2 date=2026-11-24T02:31:33Z
+load1_at_start=12.89 waited_polls=6
+ipad_boot_s=8.6 phone_boot_s=17.4
+ipad_phase_s=50.7 phone_phase_s=38.6 total_s=89.3 rc_ipad=1 rc_phone=0

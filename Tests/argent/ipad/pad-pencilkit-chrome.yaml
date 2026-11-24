@@ -1,0 +1,67 @@
+version: 1
+requires: { platform: ios }
+steps:
+  - launch: { ios: { app: com.uxheavy.sill, args: ['-SillLayout', '834x1194'] } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'square.grid.2x2' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'arrow.down.right.and.arrow.up.left' } }
+  - tool: screenshot
+  - echo: 'tap Text size'
+  - tool: gesture-tap
+    args: { x: 0.5245, y: 0.962 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Off' } }
+  - echo: 'tap 1 times'
+  - tool: gesture-tap
+    args: { x: 0.5245, y: 0.919 }
+  - await: { idle: true }
+  - echo: 'tap Text size'
+  - tool: gesture-tap
+    args: { x: 0.5245, y: 0.962 }
+  - await: { idle: true }
+  - echo: 'dock drag: Minimize controls to the trailing edge, 500 ms, no fling'
+  - tool: gesture-swipe
+    args: { fromX: 0.7165, fromY: 0.962, toX: 0.983, toY: 0.5025, durationMs: 500, momentum: false }
+  - wait: 800
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'square.grid.2x2' } }
+  - echo: 'tap Text size (trailing rail)'
+  - tool: gesture-tap
+    args: { x: 0.9565, y: 0.526 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Off' } }
+  - tool: screenshot
+  - echo: 'tap Text size (close)'
+  - tool: gesture-tap
+    args: { x: 0.9565, y: 0.526 }
+  - await: { idle: true }
+  - echo: 'tap Minimize controls'
+  - tool: gesture-tap
+    args: { x: 0.9565, y: 0.658 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: hidden, selector: { identifier: 'square.grid.2x2' } }
+  - tool: screenshot
+  - echo: 'tap Controls (corner orb)'
+  - tool: gesture-tap
+    args: { x: 0.957, y: 0.962 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { identifier: 'square.grid.2x2' } }
+  - echo: 'tap Trackpad'
+  - tool: gesture-tap
+    args: { x: 0.9565, y: 0.592 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Move the trackpad' } }
+  - tool: screenshot
+  - echo: 'tap Close the trackpad'
+  - tool: gesture-tap
+    args: { x: 0.882, y: 0.656 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: hidden, selector: { text: 'Move the trackpad' } }

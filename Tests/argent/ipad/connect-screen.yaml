@@ -1,0 +1,22 @@
+version: 1
+requires: { platform: ios }
+steps:
+  - launch: { ios: { app: com.uxheavy.sill, args: ['-SillLayout', '834x1194', '-SillConnectCase', 'methods'] } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Add a Mac' } }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Reconnect automatically' } }
+  - tool: screenshot
+  - echo: 'tap Add a Mac (toolbar plus)'
+  - tool: gesture-tap
+    args: { x: 0.9615, y: 0.033 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Cancel' } }
+  - tool: screenshot
+  - echo: 'tap first Cancel (the sheet toolbar one, first in reading order)'
+  - tool: gesture-tap
+    args: { x: 0.216, y: 0.254 }
+  - await: { idle: true }
+  - tool: await-ui-element
+    args: { condition: visible, selector: { text: 'Reconnect automatically' } }

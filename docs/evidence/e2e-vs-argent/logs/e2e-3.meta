@@ -1,0 +1,3 @@
+tool=e2e rep=3 date=2026-11-24T02:34:50Z
+load1_at_start=11.24 waited_polls=7
+ipad_phase_s=62.3 phone_phase_s=68.7 total_s=130.9 rc_ipad=3 rc_phone=1

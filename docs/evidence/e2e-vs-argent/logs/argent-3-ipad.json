@@ -1,0 +1,2640 @@
+{
+  "ok": false,
+  "total": 4,
+  "passed": 3,
+  "failed": 1,
+  "skipped": 0,
+  "durationMs": 51251,
+  "e2eTests": [
+    {
+      "path": "connect-screen.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "connect-screen",
+        "flow": "connect-screen",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "durationMs": 2018,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 2142
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Add a Mac"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 2147,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 63
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Reconnect automatically"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 64,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "a12b177e-5c08-486b-a8c5-3ada5d43d57e",
+                "kind": "screenshot",
+                "filename": "52296000-1795488042118.png",
+                "mimeType": "image/png",
+                "size": 79961,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/52296000-1795488042118.png",
+                "mtimeMs": 1795488042119.0854
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 587,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 4,
+            "kind": "echo",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "message": "tap Add a Mac (toolbar plus)",
+            "durationMs": 0,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488042120
+            },
+            "args": {
+              "x": 0.9615,
+              "y": 0.033,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 629,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 6,
+            "kind": "idle",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "warning": "the screen was still for the last 825ms of the 7500ms wait, over 1 200ms interval — but a settle takes 2 consecutive ones — a single agreeing interval can be two samples either side of an animation's turning point, so the wait ran out before the settle could be confirmed rather than because the screen never stopped. Raise this step's `timeout:`, and gate the next action on a stable element rather than on stillness.",
+            "durationMs": 7501,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 7,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 94
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Cancel"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 95,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 8,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "9b10a251-a272-418c-86a8-04c1318346d7",
+                "kind": "screenshot",
+                "filename": "344754000-1795488050358.png",
+                "mimeType": "image/png",
+                "size": 83367,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/344754000-1795488050358.png",
+                "mtimeMs": 1795488050358.3857
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 15,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 9,
+            "kind": "echo",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "message": "tap first Cancel (the sheet toolbar one, first in reading order)",
+            "durationMs": 0,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 10,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488050359
+            },
+            "args": {
+              "x": 0.216,
+              "y": 0.254,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 11,
+            "kind": "idle",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "durationMs": 5311,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 12,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 54
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Reconnect automatically"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 55,
+            "flow": "connect-screen"
+          }
+        ],
+        "startedAt": 1795488037019,
+        "durationMs": 18924
+      }
+    },
+    {
+      "path": "pad-pencilkit-chrome.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "pad-pencilkit-chrome",
+        "flow": "pad-pencilkit-chrome",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 35,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1952,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 964
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 964,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 29
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 29,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "e317f0c3-3b30-4c54-b77e-31441dc651fb",
+                "kind": "screenshot",
+                "filename": "115473000-1795488059125.png",
+                "mimeType": "image/png",
+                "size": 11555,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/115473000-1795488059125.png",
+                "mtimeMs": 1795488059125.8674
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 12,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 4,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488059126
+            },
+            "args": {
+              "x": 0.5245,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 6,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 2965,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 7,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 51
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Off"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 8,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap 1 times",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 9,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488062195
+            },
+            "args": {
+              "x": 0.5245,
+              "y": 0.919,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 10,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1346,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 11,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 12,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488063593
+            },
+            "args": {
+              "x": 0.5245,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 13,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1690,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 14,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "dock drag: Minimize controls to the trailing edge, 500 ms, no fling",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 15,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-swipe",
+            "result": {
+              "swiped": true,
+              "timestampMs": 1795488065335
+            },
+            "args": {
+              "fromX": 0.7165,
+              "fromY": 0.962,
+              "toX": 0.983,
+              "toY": 0.5025,
+              "durationMs": 500,
+              "momentum": false,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 561,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 16,
+            "kind": "wait",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 801,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 17,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1513,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 18,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 46
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 46,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 19,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size (trailing rail)",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 20,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488068257
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.526,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 53,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 21,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1680,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 22,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 52
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Off"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 53,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 23,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "41b4c031-8a56-45be-bda1-dee7765e4ee8",
+                "kind": "screenshot",
+                "filename": "42974000-1795488070056.png",
+                "mimeType": "image/png",
+                "size": 20331,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/42974000-1795488070056.png",
+                "mtimeMs": 1795488070056.4553
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 15,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 24,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size (close)",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 25,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488070057
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.526,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 26,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1132,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 27,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Minimize controls",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 28,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488071241
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.658,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 53,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 29,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1139,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 30,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 17,
+              "note": "condition met immediately — the selector never matched any element, so it may have already been hidden before the wait, or the selector is wrong"
+            },
+            "args": {
+              "condition": "hidden",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 18,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 31,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "5fbea1b4-fb47-4e7a-8c22-f4672a38f399",
+                "kind": "screenshot",
+                "filename": "452844000-1795488072466.png",
+                "mimeType": "image/png",
+                "size": 6743,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/452844000-1795488072466.png",
+                "mtimeMs": 1795488072466.4028
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 16,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 32,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Controls (corner orb)",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 33,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488072467
+            },
+            "args": {
+              "x": 0.957,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 34,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1368,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 35,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 34
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 35,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 36,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Trackpad",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 37,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488073922
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.592,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 58,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 38,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1103,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 39,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 44
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Move the trackpad"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 44,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 40,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "de8f2c4f-0abd-42dc-8115-b4daa92f4b97",
+                "kind": "screenshot",
+                "filename": "128534000-1795488075138.png",
+                "mimeType": "image/png",
+                "size": 23810,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/128534000-1795488075138.png",
+                "mtimeMs": 1795488075138.7273
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 12,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 41,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Close the trackpad",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 42,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488075139
+            },
+            "args": {
+              "x": 0.882,
+              "y": 0.656,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 43,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 769,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 44,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 46,
+              "note": "condition met immediately — the selector never matched any element, so it may have already been hidden before the wait, or the selector is wrong"
+            },
+            "args": {
+              "condition": "hidden",
+              "selector": {
+                "text": "Move the trackpad"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 46,
+            "flow": "pad-pencilkit-chrome"
+          }
+        ],
+        "startedAt": 1795488055954,
+        "durationMs": 20228
+      }
+    },
+    {
+      "path": "smoke.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "smoke",
+        "flow": "smoke",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "durationMs": 1867,
+            "flow": "smoke"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 1038
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 1038,
+            "flow": "smoke"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 28
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Text size"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 28,
+            "flow": "smoke"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 28
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "keyboard"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 29,
+            "flow": "smoke"
+          },
+          {
+            "index": 4,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 37
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "rectangle.and.hand.point.up.left"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 37,
+            "flow": "smoke"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 57
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "slider.horizontal.3"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 57,
+            "flow": "smoke"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 31
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 32,
+            "flow": "smoke"
+          },
+          {
+            "index": 7,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "4f6d1a70-6c8c-4bac-b371-62d8513bb5b4",
+                "kind": "screenshot",
+                "filename": "452500000-1795488079470.png",
+                "mimeType": "image/png",
+                "size": 11555,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/452500000-1795488079470.png",
+                "mtimeMs": 1795488079471.3005
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 21,
+            "flow": "smoke"
+          }
+        ],
+        "startedAt": 1795488076191,
+        "durationMs": 3456
+      }
+    },
+    {
+      "path": "switcher-and-controls.yaml",
+      "status": "fail",
+      "report": {
+        "e2eTest": "switcher-and-controls",
+        "flow": "switcher-and-controls",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": false,
+        "passed": 3,
+        "failed": 1,
+        "skipped": 19,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "durationMs": 1885,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 1,
+            "kind": "echo",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "message": "tap Apps",
+            "durationMs": 0,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488081714
+            },
+            "args": {
+              "x": 0.4285,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 54,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 3,
+            "kind": "idle",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1275,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 4,
+            "kind": "tool",
+            "e2eTest": "switcher-and-controls",
+            "status": "fail",
+            "tool": "await-ui-element",
+            "reason": "await-ui-element condition not met: no element matched the selector before timeout",
+            "result": {
+              "success": false,
+              "elapsed": 5003,
+              "note": "no element matched the selector before timeout",
+              "cause": "unmet"
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Done"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 5006,
+            "artifacts": {
+              "screen": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/50793000-1795488088057.png"
+            },
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 7,
+            "kind": "echo",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "message": "tap Show the full Mac desktop (Desktop card; coordinates from -SillDrawer 1, unreachable after the hang)",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 8,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 9,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 10,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 11,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 12,
+            "kind": "echo",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "message": "tap Controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 13,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 14,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 15,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 16,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 17,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 18,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 19,
+            "kind": "wait",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 20,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 21,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 22,
+            "kind": "wait",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 23,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 24,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 25,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          }
+        ],
+        "startedAt": 1795488079657,
+        "durationMs": 8567
+      }
+    }
+  ],
+  "flows": [
+    {
+      "path": "connect-screen.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "connect-screen",
+        "flow": "connect-screen",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "durationMs": 2018,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 2142
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Add a Mac"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 2147,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 63
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Reconnect automatically"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 64,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "a12b177e-5c08-486b-a8c5-3ada5d43d57e",
+                "kind": "screenshot",
+                "filename": "52296000-1795488042118.png",
+                "mimeType": "image/png",
+                "size": 79961,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/52296000-1795488042118.png",
+                "mtimeMs": 1795488042119.0854
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 587,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 4,
+            "kind": "echo",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "message": "tap Add a Mac (toolbar plus)",
+            "durationMs": 0,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488042120
+            },
+            "args": {
+              "x": 0.9615,
+              "y": 0.033,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 629,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 6,
+            "kind": "idle",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "warning": "the screen was still for the last 825ms of the 7500ms wait, over 1 200ms interval — but a settle takes 2 consecutive ones — a single agreeing interval can be two samples either side of an animation's turning point, so the wait ran out before the settle could be confirmed rather than because the screen never stopped. Raise this step's `timeout:`, and gate the next action on a stable element rather than on stillness.",
+            "durationMs": 7501,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 7,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 94
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Cancel"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 95,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 8,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "9b10a251-a272-418c-86a8-04c1318346d7",
+                "kind": "screenshot",
+                "filename": "344754000-1795488050358.png",
+                "mimeType": "image/png",
+                "size": 83367,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/344754000-1795488050358.png",
+                "mtimeMs": 1795488050358.3857
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 15,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 9,
+            "kind": "echo",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "message": "tap first Cancel (the sheet toolbar one, first in reading order)",
+            "durationMs": 0,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 10,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488050359
+            },
+            "args": {
+              "x": 0.216,
+              "y": 0.254,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 11,
+            "kind": "idle",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "durationMs": 5311,
+            "flow": "connect-screen"
+          },
+          {
+            "index": 12,
+            "kind": "tool",
+            "e2eTest": "connect-screen",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 54
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Reconnect automatically"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 55,
+            "flow": "connect-screen"
+          }
+        ],
+        "startedAt": 1795488037019,
+        "durationMs": 18924
+      }
+    },
+    {
+      "path": "pad-pencilkit-chrome.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "pad-pencilkit-chrome",
+        "flow": "pad-pencilkit-chrome",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 35,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1952,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 964
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 964,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 29
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 29,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "e317f0c3-3b30-4c54-b77e-31441dc651fb",
+                "kind": "screenshot",
+                "filename": "115473000-1795488059125.png",
+                "mimeType": "image/png",
+                "size": 11555,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/115473000-1795488059125.png",
+                "mtimeMs": 1795488059125.8674
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 12,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 4,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488059126
+            },
+            "args": {
+              "x": 0.5245,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 6,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 2965,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 7,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 51
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Off"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 8,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap 1 times",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 9,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488062195
+            },
+            "args": {
+              "x": 0.5245,
+              "y": 0.919,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 10,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1346,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 11,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 12,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488063593
+            },
+            "args": {
+              "x": 0.5245,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 13,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1690,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 14,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "dock drag: Minimize controls to the trailing edge, 500 ms, no fling",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 15,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-swipe",
+            "result": {
+              "swiped": true,
+              "timestampMs": 1795488065335
+            },
+            "args": {
+              "fromX": 0.7165,
+              "fromY": 0.962,
+              "toX": 0.983,
+              "toY": 0.5025,
+              "durationMs": 500,
+              "momentum": false,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 561,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 16,
+            "kind": "wait",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 801,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 17,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1513,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 18,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 46
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 46,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 19,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size (trailing rail)",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 20,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488068257
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.526,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 53,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 21,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1680,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 22,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 52
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Off"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 53,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 23,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "41b4c031-8a56-45be-bda1-dee7765e4ee8",
+                "kind": "screenshot",
+                "filename": "42974000-1795488070056.png",
+                "mimeType": "image/png",
+                "size": 20331,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/42974000-1795488070056.png",
+                "mtimeMs": 1795488070056.4553
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 15,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 24,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Text size (close)",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 25,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488070057
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.526,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 26,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1132,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 27,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Minimize controls",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 28,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488071241
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.658,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 53,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 29,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1139,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 30,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 17,
+              "note": "condition met immediately — the selector never matched any element, so it may have already been hidden before the wait, or the selector is wrong"
+            },
+            "args": {
+              "condition": "hidden",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 18,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 31,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "5fbea1b4-fb47-4e7a-8c22-f4672a38f399",
+                "kind": "screenshot",
+                "filename": "452844000-1795488072466.png",
+                "mimeType": "image/png",
+                "size": 6743,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/452844000-1795488072466.png",
+                "mtimeMs": 1795488072466.4028
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 16,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 32,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Controls (corner orb)",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 33,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488072467
+            },
+            "args": {
+              "x": 0.957,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 34,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1368,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 35,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 34
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 35,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 36,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Trackpad",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 37,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488073922
+            },
+            "args": {
+              "x": 0.9565,
+              "y": 0.592,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 58,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 38,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "durationMs": 1103,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 39,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 44
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Move the trackpad"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 44,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 40,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "de8f2c4f-0abd-42dc-8115-b4daa92f4b97",
+                "kind": "screenshot",
+                "filename": "128534000-1795488075138.png",
+                "mimeType": "image/png",
+                "size": 23810,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/128534000-1795488075138.png",
+                "mtimeMs": 1795488075138.7273
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 12,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 41,
+            "kind": "echo",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "message": "tap Close the trackpad",
+            "durationMs": 0,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 42,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488075139
+            },
+            "args": {
+              "x": 0.882,
+              "y": 0.656,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 52,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 43,
+            "kind": "idle",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 769,
+            "flow": "pad-pencilkit-chrome"
+          },
+          {
+            "index": 44,
+            "kind": "tool",
+            "e2eTest": "pad-pencilkit-chrome",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 46,
+              "note": "condition met immediately — the selector never matched any element, so it may have already been hidden before the wait, or the selector is wrong"
+            },
+            "args": {
+              "condition": "hidden",
+              "selector": {
+                "text": "Move the trackpad"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 46,
+            "flow": "pad-pencilkit-chrome"
+          }
+        ],
+        "startedAt": 1795488055954,
+        "durationMs": 20228
+      }
+    },
+    {
+      "path": "smoke.yaml",
+      "status": "pass",
+      "report": {
+        "e2eTest": "smoke",
+        "flow": "smoke",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": true,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "durationMs": 1867,
+            "flow": "smoke"
+          },
+          {
+            "index": 1,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 1038
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "square.grid.2x2"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 1038,
+            "flow": "smoke"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 28
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Text size"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 28,
+            "flow": "smoke"
+          },
+          {
+            "index": 3,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 28
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "keyboard"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 29,
+            "flow": "smoke"
+          },
+          {
+            "index": 4,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 37
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "rectangle.and.hand.point.up.left"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 37,
+            "flow": "smoke"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 57
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "slider.horizontal.3"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 57,
+            "flow": "smoke"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "await-ui-element",
+            "result": {
+              "success": true,
+              "elapsed": 31
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "identifier": "arrow.down.right.and.arrow.up.left"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 32,
+            "flow": "smoke"
+          },
+          {
+            "index": 7,
+            "kind": "tool",
+            "e2eTest": "smoke",
+            "status": "pass",
+            "tool": "screenshot",
+            "result": {
+              "image": {
+                "__argentArtifact": true,
+                "id": "4f6d1a70-6c8c-4bac-b371-62d8513bb5b4",
+                "kind": "screenshot",
+                "filename": "452500000-1795488079470.png",
+                "mimeType": "image/png",
+                "size": 11555,
+                "hostPath": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/452500000-1795488079470.png",
+                "mtimeMs": 1795488079471.3005
+              }
+            },
+            "outputHint": "image",
+            "args": {
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 21,
+            "flow": "smoke"
+          }
+        ],
+        "startedAt": 1795488076191,
+        "durationMs": 3456
+      }
+    },
+    {
+      "path": "switcher-and-controls.yaml",
+      "status": "fail",
+      "report": {
+        "e2eTest": "switcher-and-controls",
+        "flow": "switcher-and-controls",
+        "device": "370BC9C2-73BD-4046-8593-C27A776338F0",
+        "executionPrerequisite": "",
+        "ok": false,
+        "passed": 3,
+        "failed": 1,
+        "skipped": 19,
+        "errored": 0,
+        "steps": [
+          {
+            "index": 0,
+            "kind": "launch",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "durationMs": 1885,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 1,
+            "kind": "echo",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "message": "tap Apps",
+            "durationMs": 0,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 2,
+            "kind": "tool",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "tool": "gesture-tap",
+            "result": {
+              "tapped": true,
+              "timestampMs": 1795488081714
+            },
+            "args": {
+              "x": 0.4285,
+              "y": 0.962,
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 54,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 3,
+            "kind": "idle",
+            "e2eTest": "switcher-and-controls",
+            "status": "pass",
+            "warning": "the screen settled, but a small part of it was still changing while it did — a spinner, a caret, a progress dot. If it is a loading spinner then the screen had not finished loading, and stillness cannot tell those apart: look at what is moving, and gate the next action on the element the loading produces rather than on this settle.",
+            "durationMs": 1275,
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 4,
+            "kind": "tool",
+            "e2eTest": "switcher-and-controls",
+            "status": "fail",
+            "tool": "await-ui-element",
+            "reason": "await-ui-element condition not met: no element matched the selector before timeout",
+            "result": {
+              "success": false,
+              "elapsed": 5003,
+              "note": "no element matched the selector before timeout",
+              "cause": "unmet"
+            },
+            "args": {
+              "condition": "visible",
+              "selector": {
+                "text": "Done"
+              },
+              "udid": "370BC9C2-73BD-4046-8593-C27A776338F0"
+            },
+            "durationMs": 5006,
+            "artifacts": {
+              "screen": "/var/folders/dl/2dfnt6wn5_j23gb4bcdg9zk80000gn/T/simserver-hhZenP/media/50793000-1795488088057.png"
+            },
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 5,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 6,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 7,
+            "kind": "echo",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "message": "tap Show the full Mac desktop (Desktop card; coordinates from -SillDrawer 1, unreachable after the hang)",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 8,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 9,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 10,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 11,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 12,
+            "kind": "echo",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "message": "tap Controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 13,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 14,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 15,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 16,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 17,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 18,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 19,
+            "kind": "wait",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 20,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 21,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 22,
+            "kind": "wait",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 23,
+            "kind": "idle",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 24,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          },
+          {
+            "index": 25,
+            "kind": "tool",
+            "status": "skip",
+            "e2eTest": "switcher-and-controls",
+            "flow": "switcher-and-controls"
+          }
+        ],
+        "startedAt": 1795488079657,
+        "durationMs": 8567
+      }
+    }
+  ]
+}
